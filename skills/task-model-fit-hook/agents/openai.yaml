@@ -1,0 +1,4 @@
+interface:
+  display_name: "Task Model Fit Hook"
+  short_description: "Install project hooks that check model/task fit"
+  default_prompt: "Use $task-model-fit-hook to install a project hook that checks model and reasoning effort before each task."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Contract-First Dev Loop"
+  short_description: "Contract-first docs-driven delivery loop"
+  default_prompt: "Use $contract-first-dev-loop to continue the next tracked implementation task in this project."
